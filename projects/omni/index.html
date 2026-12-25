@@ -1,0 +1,55 @@
+---
+layout: personal-revamp
+title: Omni for Mac
+permalink: /projects/omni/
+---
+<style>
+.omni-title {display:flex;align-items:center;gap:1rem}
+.omni-title img {width:clamp(4rem,12vw,6rem);height:auto;border-radius:22%;box-shadow:0 1px 3px #1b352830}
+.omni-download {display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem;margin:1.4rem 0 .8rem}
+.omni-download a {display:inline-flex;align-items:center;gap:.6rem;padding:.75rem 1.2rem;border-radius:.6rem;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+.omni-download a:hover {background:var(--ink)}
+.omni-download span,.intro .omni-note {font-size:.93rem}
+.omni-note strong {font-weight:650}
+.omni-hash {overflow-wrap:anywhere;font-size:.9rem}
+kbd {border:1px solid var(--line);border-radius:.3rem;padding:.12rem .4rem;background:#fff9;white-space:nowrap}
+</style>
+<section class="intro">
+  <div class="omni-title">
+    <img src="/projects/omni/omni.png" alt="" width="96" height="96">
+    <h1>Omni</h1>
+  </div>
+  <p>A file toolkit for your Mac. Convert iPhone photos, merge PDFs, trim videos and check files from one keyboard shortcut. Your files stay on your Mac.</p>
+  <div class="omni-download">
+    <a href="/projects/omni/Omni-0.2.0-arm64.dmg" download>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+      </svg>
+      Download for Apple silicon
+    </a>
+    <span>0.2.0 preview · DMG · 6.6 MB</span>
+  </div>
+  <p class="omni-note"><strong>Before you install</strong> · This preview has an ad hoc signature. Apple hasn’t notarized it. macOS may block it from opening.</p>
+</section>
+<section class="row">
+  <h2>Get started</h2>
+  <div>
+    <p>Open the disk image and drag Omni into Applications. Launch Omni, then press <kbd>⌘ ⇧ O</kbd> to open the palette.</p>
+    <p>Try dropping a few photos into the palette. Search for <strong>share photos</strong>, choose a destination and Omni will save JPEG copies up to 1920 px with location data removed by default.</p>
+  </div>
+</section>
+<section class="row">
+  <h2>What’s built in</h2>
+  <div>
+    <p>Photo sharing, HEIC conversion to JPEG or PNG, and file checksums work out of the box.</p>
+    <p>Other image tools use ImageMagick. Video tools use FFmpeg and FFprobe. PDF tools use qpdf and Ghostscript. Omni shows what you need when you choose a tool.</p>
+  </div>
+</section>
+<section class="row">
+  <h2>Build details</h2>
+  <div>
+    <p>Apple silicon (arm64) · macOS 11 or later · Built on macOS 26.3</p>
+    <p><a href="/projects/omni/Omni-0.2.0-arm64.dmg.sha256" download>Download the SHA-256 checksum</a></p>
+    <p class="omni-hash"><code>430886be3ea2a5523e8fb3ce1cfb5709c462ea43abf7cd69fba0a7a3d504ade6</code></p>
+  </div>
+</section>

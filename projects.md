@@ -3,7 +3,13 @@ layout: page
 title: Projects
 ---
 
-## Open Soruce Projects
+## Mac apps
+
+### [Omni for Mac](/projects/omni/)
+
+A local toolkit for photos, videos, PDFs and checksums. [Download the Apple silicon preview](/projects/omni/).
+
+## Open Source Projects
 
 ### areq
 - **Name**: Areq (Asynchronous requests)
