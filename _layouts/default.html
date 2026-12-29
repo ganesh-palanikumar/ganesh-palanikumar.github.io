@@ -1,16 +1,36 @@
-<!DOCTYPE html>
-<html lang="en-us">
-
+<!doctype html>
+<html lang="en">
 {% include head.html %}
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  {% include icons.html %}
+  {% assign home = '/' | relative_url %}
+  <header class="masthead wrap">
+    <a class="brand" href="{{ home }}">
+      <img src="{{ '/public/images/grove.svg' | relative_url }}" alt="" width="42" height="39">
+      {{ site.title }}
+    </a>
+    <nav aria-label="Main">
+      <a href="{{ home }}#work">Work</a>
+      <a href="{{ home }}#experience">Experience</a>
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+      <a class="resume-link" href="{{ '/career/' | relative_url }}"{% if page.url == '/career/' %} aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#file"/></svg>Résumé
+      </a>
+    </nav>
+  </header>
 
-<body class="theme-base-0d">
-
-  {% include sidebar.html %}
-
-  <div class="content container">
+  <main id="content" class="wrap{% unless page.url == '/' %} interior{% endunless %}">
     {{ content }}
-  </div>
+  </main>
 
+  <footer class="footer wrap">
+    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <nav aria-label="Contact">
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ site.author.github }}">GitHub</a>
+      <a href="{{ '/atom.xml' | relative_url }}">Feed</a>
+    </nav>
+  </footer>
 </body>
-
 </html>

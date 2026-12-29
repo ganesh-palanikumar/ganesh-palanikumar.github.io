@@ -1,6 +1,17 @@
 ---
-layout: personal-revamp
+layout: default
 title: Writing
+description: Articles on Python, backend engineering and the decisions behind production AI agents.
 ---
-<section class="intro"><h1>Writing</h1><p>Notes on software engineering and building AI agents that people can rely on.</p></section>
-<section class="row"><h2>Series</h2><article><h3><a href="{{ '/writing/ai-engineering/' | relative_url }}">AI engineering</a></h3><p>A planned series on building, evaluating, and operating agents in production.</p></article></section>
+<div class="intro">
+  <h1>Writing</h1>
+  <p>Notes on Python, backend systems, and the decisions behind production AI agents.</p>
+</div>
+{% include posts.html %}
+<section class="row">
+  <h2>Coming up</h2>
+  <article>
+    <h3><a href="{{ '/writing/ai-engineering/' | relative_url }}">AI engineering</a></h3>
+    <p>A series on deciding what an agent can do, recovering from failed tool calls, and testing the result.</p>
+  </article>
+</section>

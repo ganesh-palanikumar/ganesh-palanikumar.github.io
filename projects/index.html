@@ -1,0 +1,50 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+description: Engineering work at Omneky, local tools for the Mac, open source Python, and research on distributed computing.
+---
+<div class="intro">
+  <h1>Projects</h1>
+  <p>I build tools for marketers, Mac users, and Python developers. Here’s how they work.</p>
+</div>
+
+<section class="row" id="omneky">
+  <h2>Omneky</h2>
+  <div class="stack">
+    <article>
+      <h3>AI agent</h3>
+      <p>I designed and built Omneky’s agent from the ground up. Marketers can give it a brief, review the ads it generates, and approve a campaign for launch.</p>
+      <p><a href="https://www.omneky.com/">See the agent at Omneky</a></p>
+    </article>
+    <article>
+      <h3>Ad platform integrations</h3>
+      <p>I built the services that bring campaign data into Omneky and send approved ads out to each platform. I also led three engineers through the move from our own data pipeline to Airbyte and built monitoring and alerts for the new pipeline.</p>
+    </article>
+  </div>
+</section>
+
+<section class="row" id="mac-apps">
+  <h2>Omni for Mac</h2>
+  <div>
+    <p>To share a batch of iPhone photos, I want to resize them, convert them to JPEG, and strip their location data in one step. Omni does all three with a single command. Its 15 tools run entirely on your Mac.</p>
+    <p><a href="{{ '/projects/omni/' | relative_url }}">Get the Apple silicon preview</a></p>
+  </div>
+</section>
+
+<section class="row" id="open-source-projects">
+  <h2>areq</h2>
+  <div>
+    <p>Switching to async Python often means changing how you handle HTTP responses, exceptions, and tests. I wrote <code>areq</code> so you can migrate one call at a time and keep the <code>requests</code> interface.</p>
+    <p><a href="https://github.com/ganesh-palanikumar/areq">View on GitHub</a> · <a href="{{ '/2025/07/06/introducing-areq/' | relative_url }}">Read the story behind areq</a></p>
+  </div>
+</section>
+
+<section class="row" id="research">
+  <h2>Research</h2>
+  <div>
+    <h3>Load balancing in distributed computing</h3>
+    <p>What happens when one slow worker holds up a whole computation? My coauthors and I studied how to use partial results from workers running at different speeds. Our paper won the Best Paper award at SIGMETRICS 2020.</p>
+    <p><a href="https://arxiv.org/abs/1804.10331">Read the paper on arXiv</a></p>
+  </div>
+</section>

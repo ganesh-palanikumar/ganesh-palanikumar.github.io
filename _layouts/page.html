@@ -1,8 +1,9 @@
 ---
 layout: default
 ---
-
-<div class="page">
-  <h1 class="page-title">{{ page.title }}</h1>
-  {{ content }}
-</div>
+<article>
+  <div class="intro"><h1>{{ page.title | escape }}</h1></div>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

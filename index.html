@@ -1,31 +1,73 @@
 ---
-layout: personal-revamp
+layout: default
 title: Home
 ---
-<section class="intro">
-<h1>Hi, I’m Ganesh.</h1>
-<p>I’m a software engineer in San Jose. I build production AI agents and the backend systems that make them useful. At Omneky, I lead engineering decisions across the product and built its AI agent from the ground up.</p>
+<section class="hero">
+  <div class="introduction">
+    <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> San Jose, California</p>
+    <h1>Hi, I’m <em>Ganesh</em><span>.</span></h1>
+    <p class="bio">I’m a software engineer building AI agents and backend systems at <a href="#experience">Omneky</a>. Before that, I worked on ML privacy at <a href="#apple">Apple</a>.</p>
+    <div class="actions">
+      <a class="button" href="mailto:{{ site.author.email }}"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+      <a class="github" href="{{ site.author.github }}"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+    </div>
+  </div>
+  <img class="valley" src="{{ '/public/images/santa-clara-valley.webp' | relative_url }}" width="1300" height="743" fetchpriority="high" alt="San Jose at sunset, seen from a winding trail through the foothills.">
 </section>
-<section class="row" id="work">
-<h2>Selected work</h2>
-<div class="stack">
-<article><h3>Omneky AI agent</h3><p>Built the agent end to end, from the initial architecture through production.</p></article>
-<article><h3>Ad platform integrations</h3><p>Designed and maintained the importers and launchers that connect Omneky to external ad platforms.</p></article>
-</div>
+
+<section class="home-section" id="work">
+  <div class="section-heading">
+    <h2>Selected work</h2>
+    <a class="more" href="{{ '/projects/' | relative_url }}">All projects</a>
+  </div>
+  <div class="projects">
+    <a class="project" href="{{ '/projects/' | relative_url }}#omneky">
+      <span class="drawing chip" aria-hidden="true"></span>
+      <h3>Omneky AI Agent</h3>
+      <p>I built the agent that helps marketers plan, create, and launch ad campaigns.</p>
+    </a>
+    <a class="project" href="{{ '/projects/omni/' | relative_url }}">
+      <span class="drawing mac" aria-hidden="true"></span>
+      <h3>Omni for Mac</h3>
+      <p>One keyboard shortcut for 15 file tools. Convert photos, merge PDFs, and trim videos offline.</p>
+    </a>
+    <a class="project" href="https://github.com/ganesh-palanikumar/areq">
+      <span class="drawing plane" aria-hidden="true"></span>
+      <h3>areq</h3>
+      <p>An async HTTP library for Python that keeps the familiar interface of <code>requests</code>.</p>
+    </a>
+  </div>
 </section>
-<section class="row" id="experience">
-<h2>Experience</h2>
-<div class="stack">
-<p><strong>Omneky.</strong> Backend engineering and technical leadership.</p>
-<p><strong>Apple.</strong> Software engineering in ML privacy.</p>
-<p><strong>Education.</strong> MS from Carnegie Mellon University and BTech in Computer Science from IIT Madras. SIGMETRICS 2020 Best Paper.</p>
-</div>
+
+<section class="home-section" id="experience">
+  <div class="section-heading">
+    <h2>Experience</h2>
+    <a class="more" id="resume" href="{{ '/career/' | relative_url }}">Full résumé</a>
+  </div>
+  <div class="positions">
+    <article>
+      <h3>Omneky</h3>
+      <p>I lead technical decisions for our backend, from ad platform integrations to the services behind our AI agent.</p>
+      <span>2023 – Present</span>
+    </article>
+    <article id="apple">
+      <h3>Apple</h3>
+      <p>I built on-device frameworks for private federated learning and tools for running experiments.</p>
+      <span>2019 – 2022</span>
+    </article>
+    <article>
+      <h3>Samsung</h3>
+      <p>I developed services for Samsung Pay in India and backend APIs for the team in Spain.</p>
+      <span>2015 – 2017</span>
+    </article>
+  </div>
+  <p class="education">I studied at IIT Madras and Carnegie Mellon. Our <a href="https://arxiv.org/abs/1804.10331">paper on load balancing</a> won Best Paper at SIGMETRICS 2020.</p>
 </section>
-<section class="row" id="writing">
-<h2>Writing</h2>
-<div><p>I’m planning a series on building and operating AI agents in production.</p><p><a href="{{ '/writing/' | relative_url }}">Explore writing</a></p></div>
-</section>
-<section class="row" id="resume">
-<h2>Résumé</h2>
-<div>{% if site.resume_url %}<a href="{{ site.revamp_resume_url | relative_url }}" download>Download résumé (PDF)</a>{% else %}<p><a href="mailto:ganeshpkumar93@gmail.com?subject=Résumé%20request">Request my résumé by email</a></p>{% endif %}</div>
+
+<section class="home-section" id="writing">
+  <div class="section-heading">
+    <h2>Writing</h2>
+    <a class="more" href="{{ '/writing/' | relative_url }}">All writing</a>
+  </div>
+  {% include posts.html limit=3 %}
 </section>
