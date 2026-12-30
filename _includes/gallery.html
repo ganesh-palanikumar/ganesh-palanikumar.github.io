@@ -1,0 +1,32 @@
+{% assign gallery = site.data.gallery %}
+<section class="block" id="photos">
+  <div class="sectionHead">
+    <img class="pix" src="{{ site.baseurl }}/public/images/photos.svg" alt="" width="32" height="30">
+    <h2>Through my lens</h2>
+    <button class="gallerySwitch" data-gallery aria-controls="collection" aria-expanded="false" hidden>
+      <svg class="ic" aria-hidden="true"><use href="#grid"/></svg>
+      <span>View all {{ gallery.photos | size }} photos</span>
+    </button>
+  </div>
+  <p class="photoIntro">Some places I’ve traveled to. Some I’ve called home. A few things I’d have missed if I’d walked a little faster.</p>
+  <div class="prints highlights" hidden>
+    {% assign rows = gallery.highlights %}
+    {% include prints.html %}
+  </div>
+  <div id="collection">
+    {% for series in gallery.series %}
+      <section class="series">
+        <h3>{{ series.title }}</h3>
+        <div class="prints">
+          {% assign rows = series.rows %}
+          {% include prints.html %}
+        </div>
+      </section>
+    {% endfor %}
+    <div class="galleryEnd" hidden>
+      <button class="gallerySwitch" data-gallery aria-controls="collection">
+        <svg class="ic" aria-hidden="true"><use href="#camera"/></svg>Back to highlights
+      </button>
+    </div>
+  </div>
+</section>

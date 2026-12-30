@@ -2,6 +2,8 @@
 layout: post
 title: "Meet areq: Async Python Requests Without Losing Your Sanity"
 publish: true
+topic: Python
+summary: I wanted to make my scripts asynchronous without rewriting every call to requests. Here’s how that turned into a library.
 ---
 
 <!-- # Meet areq: Async Python Requests Without Losing Your Sanity -->

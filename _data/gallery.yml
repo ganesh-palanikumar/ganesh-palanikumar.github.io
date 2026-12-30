@@ -1,0 +1,61 @@
+highlights:
+- [aurora, arch, island]
+- [bee, grass, road]
+series:
+- title: After Dark
+  rows:
+  - [aurora, bridge, moon]
+- title: Little Worlds
+  rows:
+  - [bee, seed, grass, leaf]
+- title: The Same Sky
+  rows:
+  - [arch, canopy, bricks, towers]
+- title: City Evenings
+  rows:
+  - [river, bus]
+  - [skyline, road]
+- title: Where the World Opens Up
+  rows:
+  - [valley, island]
+  - [mountain, falls, ocean]
+  - [coast]
+photos:
+  aurora: {title: When the Sky Blushed, alt: Curtains of magenta and violet light above a dark ridge., width: 1536, height: 1152,
+    extension: jpg}
+  arch: {title: A Frame Within a Frame, alt: 'The white dome of the Taj Mahal framed by the dark, scalloped arch of the gateway.',
+    width: 1536, height: 1536, extension: jpg}
+  bee: {title: Between Blossoms, alt: A honeybee in mid-flight between purple spikes of lavender., width: 1536, height: 1152, extension: jpg}
+  grass: {title: The Last Light, alt: The low sun outlines a single stem of golden grass., width: 1152, height: 1536, extension: jpg}
+  island: {title: An Island of Silence, alt: Pines frame Wizard Island in the deep blue water of Crater Lake., width: 1536, height: 1536,
+    extension: jpg}
+  road: {title: The Road Ahead, alt: Painted lane lines converge on a winter sunset between bare trees and parked cars., width: 1536,
+    height: 1536, extension: webp}
+  bridge: {title: A Bridge Between Two Lights, alt: Orange fog hangs over the Golden Gate Bridge as blue lights shimmer on the
+      water., width: 1152, height: 1536, extension: jpg}
+  moon: {title: The Neighborhood at Night, alt: A band of clouds sweeps above the moon and trees lit by streetlights., width: 1152,
+    height: 1536, extension: jpg}
+  seed: {title: Before the Breeze, alt: The fine white filaments of a dandelion against soft green grass., width: 1152, height: 1536,
+    extension: webp}
+  leaf: {title: At Ground Level, alt: 'A curled autumn leaf on the forest floor, with circles of light in the canopy beyond.',
+    width: 864, height: 1536, extension: jpg}
+  canopy: {title: Looking Up, alt: Treetops form a ragged circle around a patch of blue sky., width: 1152, height: 1536, extension: jpg}
+  bricks: {title: A Courtyard of Sky, alt: Two brick walls narrow toward a row of trees below drifting clouds., width: 1536, height: 1152,
+    extension: webp}
+  towers: {title: City Geometry, alt: A grid of white stone and windows rises beside the glass face of One World Trade Center.,
+    width: 1152, height: 1536, extension: jpg}
+  river: {title: Pittsburgh at Dusk, alt: A white fountain and its reflection on the Pittsburgh waterfront beneath rolling clouds.,
+    width: 1536, height: 1013, extension: webp}
+  bus: {title: At a Red Light, alt: A bus waits at a traffic light under a pink evening sky., width: 1536, height: 1152, extension: webp}
+  skyline: {title: Crossing into Manhattan, alt: Warm lights on the bridge below the blue Manhattan skyline., width: 1536, height: 1152,
+    extension: webp}
+  valley: {title: Into Yosemite, alt: Pines and granite cliffs framing the distant end of Yosemite Valley., width: 1536, height: 1152,
+    extension: jpg}
+  mountain: {title: Snowmelt, alt: A snow-streaked mountain rises beyond a pine forest and a rippling lake., width: 1536, height: 1152,
+    extension: jpg}
+  falls: {title: Through the Pines, alt: Twin cascades falling into a turquoise pool in the forest., width: 1152, height: 1536,
+    extension: jpg}
+  ocean: {title: Silver Water, alt: A break in the clouds leaves a pale band of light on the ocean., width: 1152, height: 1536,
+    extension: jpg}
+  coast: {title: At the Edge of Day, alt: A coastal road curves away from an orange sunset reflected in the sea., width: 1536,
+    height: 558, extension: jpg}

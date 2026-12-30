@@ -15,7 +15,10 @@ title:            Ganesh Palanikumar
 tagline:          'Software Engineer'
 description:      'Ganesh Palanikumar, a software engineer in San Jose building AI agents, backend systems and tools for the Mac.'
 url:              https://ganeshpkumar.dev
+# Keep Atom identifiers stable when the site moves to a new domain.
+feed_id:          https://ganesh-palanikumar.github.io
 baseurl:          ""
+aalam_url:        https://arcloom.cc/games/aalam/
 
 author:
   name:           'Ganesh Palanikumar'

@@ -1,5 +1,6 @@
 <head>
   <meta charset="utf-8">
+  <meta name="theme-color" content="#080f20">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% capture page_title %}{% if page.url == '/' %}{{ site.title }} · {{ site.tagline }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}{% endcapture %}
   {% assign description = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | strip | truncate: 160 %}
@@ -9,9 +10,16 @@
   <meta property="og:title" content="{{ page_title | escape }}">
   <meta property="og:description" content="{{ description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/public/images/santa-clara-valley.webp' | absolute_url }}">
-  <link rel="icon" type="image/svg+xml" href="{{ '/public/images/grove.svg' | relative_url }}">
+  <meta property="og:image" content="{{ '/public/images/dusk.webp' | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/public/images/home.svg' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/atom.xml' | relative_url }}">
   <link rel="preload" href="{{ '/public/fonts/Fraunces_400Regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/public/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/public/css/dusk.css' | relative_url }}">
+  {% if page.url == '/' %}
+    <link rel="stylesheet" href="{{ '/public/css/photographs.css' | relative_url }}">
+  {% else %}
+    <link rel="stylesheet" href="{{ '/public/css/pages.css' | relative_url }}">
+  {% endif %}
+  <script type="module" src="{{ '/public/js/site.js' | relative_url }}"></script>
 </head>

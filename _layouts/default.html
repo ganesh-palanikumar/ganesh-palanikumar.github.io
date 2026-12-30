@@ -1,36 +1,73 @@
 <!doctype html>
 <html lang="en">
 {% include head.html %}
-<body>
+<body class="dusk">
   <a class="skip" href="#content">Skip to content</a>
   {% include icons.html %}
   {% assign home = '/' | relative_url %}
-  <header class="masthead wrap">
-    <a class="brand" href="{{ home }}">
-      <img src="{{ '/public/images/grove.svg' | relative_url }}" alt="" width="42" height="39">
-      {{ site.title }}
-    </a>
-    <nav aria-label="Main">
-      <a href="{{ home }}#work">Work</a>
-      <a href="{{ home }}#experience">Experience</a>
-      <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Writing</a>
-      <a class="resume-link" href="{{ '/career/' | relative_url }}"{% if page.url == '/career/' %} aria-current="page"{% endif %}>
-        <svg class="icon" aria-hidden="true"><use href="#file"/></svg>Résumé
-      </a>
-    </nav>
-  </header>
+  <div id="frame">
+    <div id="home">
+      <div class="studioBar">
+        <header class="pageHead wrap">
+          <a class="brand" href="{{ home }}#home">
+            <img class="pix" src="{{ site.baseurl }}/public/images/home.svg" alt="" width="32" height="30">
+            {{ site.title }}
+          </a>
+          <button class="menu" aria-controls="navigation" aria-expanded="false" hidden>
+            <svg class="ic" aria-hidden="true"><use href="#menu"/></svg><span>Menu</span>
+          </button>
+          <nav class="siteNav" aria-label="Main navigation" id="navigation">
+            <a href="{{ home }}#engineering" data-link="engineering">Engineering</a>
+            <a href="{{ home }}#blog" data-link="blog">Blog</a>
+            <a href="{{ home }}#games" data-link="games">Games</a>
+            <a href="{{ home }}#writing" data-link="writing">Writing</a>
+            <a href="{{ home }}#photos" data-link="photos">Photos</a>
+            <a href="{{ home }}#about" data-link="about">About</a>
+            <a href="{{ '/career/' | relative_url }}" data-panel="resume" class="cv">Résumé</a>
+          </nav>
+        </header>
+        <div class="readingLine"></div>
+      </div>
 
-  <main id="content" class="wrap{% unless page.url == '/' %} interior{% endunless %}">
-    {{ content }}
-  </main>
+      <main id="content"{% unless page.url == '/' %} class="wrap interior"{% endunless %}>
+        {{ content }}
+      </main>
+      <footer class="siteFooter wrap">
+        <a class="brand" href="{{ home }}">
+          <img class="pix" src="{{ site.baseurl }}/public/images/home.svg" alt="" width="32" height="30">
+          {{ site.title }}
+        </a>
+        <nav aria-label="More">
+          <a href="{{ '/projects/' | relative_url }}">Projects</a>
+          <a href="{{ '/writing/' | relative_url }}">Writing</a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
+          <a href="{{ '/atom.xml' | relative_url }}">Feed</a>
+        </nav>
+        <a href="#home">Back to top</a>
+      </footer>
+    </div>
+  </div>
 
-  <footer class="footer wrap">
-    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
-    <nav aria-label="Contact">
-      <a href="mailto:{{ site.author.email }}">Email</a>
-      <a href="{{ site.author.github }}">GitHub</a>
-      <a href="{{ '/atom.xml' | relative_url }}">Feed</a>
-    </nav>
-  </footer>
+  {% if page.url == '/' %}
+    <dialog id="reader" aria-labelledby="modalTitle">
+      <header>
+        <strong aria-live="polite" id="modalTitle"></strong>
+        <button type="button" id="dismiss" aria-label="Close">
+          <svg class="ic" aria-hidden="true"><use href="#close"/></svg>
+        </button>
+      </header>
+      <div id="article"></div>
+    </dialog>
+    <template id="lightbox">
+      <div class="lightbox">
+        <div class="photoStage"><img alt=""></div>
+        <div class="photoControls">
+          <button type="button" class="step prev">Previous</button>
+          <span role="status"><span class="groupName"></span><span class="counter"></span></span>
+          <button type="button" class="step next">Next</button>
+        </div>
+      </div>
+    </template>
+  {% endif %}
 </body>
 </html>
