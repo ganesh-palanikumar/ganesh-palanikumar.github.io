@@ -1,0 +1,59 @@
+---
+layout: default
+title: Résumé
+permalink: /career/
+description: Ganesh Palanikumar’s experience at Omneky, Apple and Samsung, education, selected projects and research.
+---
+<article class="resume prose">
+  <h1>Ganesh Palanikumar</h1>
+  <p class="details">Software engineer · San Jose, California</p>
+  <p class="print-only">{{ site.author.email }} · ganeshpkumar.dev · github.com/ganesh-palanikumar</p>
+  <div class="actions">
+    {% if site.resume_url %}
+    <a class="button" href="{{ site.resume_url | relative_url }}" download>Download résumé (PDF)</a>
+    {% else %}
+    <a class="button" href="mailto:{{ site.author.email }}?subject=R%C3%A9sum%C3%A9%20request"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Request current résumé</a>
+    {% endif %}
+    <a href="{{ '/public/Ganesh_Palanikumar_Resume.pdf' | relative_url }}" download>Archived PDF · Sep 2024</a>
+  </div>
+
+  <h2 id="experience">Experience</h2>
+  <h3 id="omneky-inc">Omneky</h3>
+  <p class="role">Data Engineering Lead · San Francisco, CA · Jan 2023 – Present</p>
+  <ul>
+    <li>Built Omneky’s AI agent from initial design through deployment. Set the technical direction for the backend across the product.</li>
+    <li>Built integrations to import campaign data and launch ads. Designed a data access API for backend services and AI workloads.</li>
+    <li>Led a team of three engineers through a migration from a custom ETL pipeline to Airbyte and built monitoring and alerts for the new system.</li>
+    <li>Led backend development for a customer analytics dashboard, including database design and deployment on AWS.</li>
+  </ul>
+
+  <h3 id="apple-inc">Apple</h3>
+  <p class="role">Software Engineer · Cupertino, CA · Feb 2019 – Oct 2022</p>
+  <ul>
+    <li>Developed the on-device framework for private federated learning in Core ML Privacy, demonstrated at NeurIPS 2019.</li>
+    <li>Built frameworks and background services for API integration and A/B testing. Worked across teams to detect allocation problems in experiments.</li>
+    <li>Maintained Spark jobs and built dashboards and statistical tools for analyzing experiment results.</li>
+  </ul>
+
+  <h3 id="samsung-rd-institute">Samsung R&amp;D Institute</h3>
+  <p class="role">Senior Software Engineer · Bengaluru, India · Aug 2015 – May 2017</p>
+  <ul>
+    <li>Led development of the value-added services module for Samsung Pay India.</li>
+    <li>Built backend services and REST APIs for the Samsung Pay Spain admin portal and supported server performance tests.</li>
+  </ul>
+
+  <h2 id="education">Education</h2>
+  <p><strong>Carnegie Mellon University</strong> · Master of Computational Data Science, 2018<br>
+  Benchmarked named entity recognition systems for the ACAI/Fairhair.ai capstone.</p>
+  <p><strong>IIT Madras</strong> · BTech in Computer Science and Engineering, 2015<br>
+  Designed a sharing-aware last-level cache replacement policy for multithreaded workloads.</p>
+
+  <h2 id="achievements">Research</h2>
+  <p><strong>SIGMETRICS 2020 Best Paper</strong> · Coauthor of <a href="https://arxiv.org/abs/1804.10331">Rateless Codes for Near-Perfect Load Balancing in Distributed Matrix-Vector Multiplication</a>.</p>
+
+  <h2 id="key-projects">Independent projects</h2>
+  <p><a href="{{ '/projects/omni/' | relative_url }}">Omni</a> brings 15 offline file tools to a Mac keyboard shortcut. <a href="https://github.com/ganesh-palanikumar/areq">areq</a> adds async HTTP to Python programs using the familiar <code>requests</code> interface.</p>
+
+  <h2 id="skills">Technical skills</h2>
+  <p>Python, Java, SQL, FastAPI, SQLAlchemy, PostgreSQL, Spark, Airbyte, AWS</p>
+</article>

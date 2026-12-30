@@ -1,0 +1,10 @@
+<div class="entries">
+  {% assign visible_posts = site.posts | where_exp: "post", "post.publish != false" %}
+  {% assign post_count = include.limit | default: visible_posts.size %}
+  {% for post in visible_posts limit:post_count %}
+    <a class="entry" href="{{ post.url | relative_url }}">
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      <span>{{ post.title | escape }}</span>
+    </a>
+  {% endfor %}
+</div>

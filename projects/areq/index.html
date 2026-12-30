@@ -1,0 +1,17 @@
+---
+layout: default
+title: areq
+description: An example of using areq for asynchronous HTTP requests in Python.
+---
+<article class="article prose">
+  <h1>areq</h1>
+  <p>Switching a script to asynchronous HTTP often means rewriting the code around every request. I wanted to keep the familiar parts of Python’s <code>requests</code> library.</p>
+  <pre><code>import areq
+
+async def load(url):
+    response = await areq.get(url)
+    response.raise_for_status()
+    return response.json()</code></pre>
+  <p>With areq, you can move calls over one at a time, keeping your existing checks and exception handling.</p>
+  <div class="actions"><a href="{{ site.author.github }}/areq">Source on GitHub</a><a href="{{ site.baseurl }}/2025/07/06/introducing-areq/">Read the essay</a></div>
+</article>

@@ -1,0 +1,135 @@
+/* Dusk Studio */
+.dusk #home{--bar:92px;isolation:isolate}
+.dusk .studioBar{position:sticky;top:0;z-index:8;height:var(--bar);border-bottom:1px solid transparent}
+.dusk .studioBar.overPage,.studioBar:has(.siteNav.visible){background:rgba(8,15,32,.92);border-color:#9eb5f020;backdrop-filter:blur(18px)}
+.dusk .studioBar .pageHead{height:100%;padding-block:0}
+.dusk .readingLine{position:absolute;inset:auto 0 -1px;height:2px;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#d77852,#ffce7d 90%,#ffe5ae)}
+.dusk .readingLine:after{content:"";position:absolute;width:5px;height:4px;right:0;top:-1px;background:#ffe3a9;box-shadow:0 0 10px 2px #ffc0719c}
+.dusk .siteNav a{position:relative;text-decoration:none}
+.dusk .siteNav a[aria-current]{color:var(--accent)}
+.dusk .siteNav a.cv:after{display:none}
+.dusk .siteNav a:after{content:"";position:absolute;inset:auto 0 -6px;background:var(--accent);height:2px;transform:scaleX(0);transform-origin:left}
+.dusk .siteNav a:is(:hover,:focus-visible,[aria-current]):after{transform:scaleX(1)}
+.dusk .block{scroll-margin-top:var(--bar)}
+.dusk :is(#writing,#games) .sectionHead{position:relative}
+html:has(.studioReady.studioMoves){scroll-behavior:smooth}
+.dusk .scene{margin-top:calc(-1 * var(--bar));padding-top:var(--bar);--axis-x:68%;--axis-y:57%}
+.dusk .scene:after{z-index:1;pointer-events:none}
+.dusk .scene:before{content:"";position:absolute;inset:0;background:var(--base);pointer-events:none;opacity:var(--evensong,0);z-index:2}
+.dusk .studioIntro{z-index:3;pointer-events:none}
+.dusk .introCopy{pointer-events:auto}
+.skyWindow{position:absolute;inset:0;container-type:size;pointer-events:none}
+.dusk .scene .skyWindow.signs{z-index:3;mask-image:none}
+.highSky{display:none}
+.studioArt{position:absolute;width:max(100cqw,250.0631cqh);aspect-ratio:1983/793;left:var(--axis-x);top:var(--axis-y);translate:calc(-1 * var(--axis-x)) calc(-1 * var(--axis-y));transform-origin:74% 64%}
+.dusk .scene .studioArt :is(.duskBg,canvas),#deskObjects{inset:0;width:100%;height:100%;position:absolute;display:block;object-fit:fill;mask-image:none;z-index:auto}
+#night{image-rendering:pixelated}
+.deskLink{position:absolute;translate:-50% -50%;min-width:34px;min-height:30px;pointer-events:auto;display:flex;justify-content:center;align-items:center;outline:none!important}
+.deskLink:before{content:"";position:absolute;inset:-45% -30%;background:radial-gradient(ellipse,#ffce6836,transparent 67%);opacity:0;pointer-events:none}
+.deskLink span{font:400 .875rem/1.15 var(--mono);color:#ffe2a5;background:#0b142b;box-shadow:0 3px 0 #0a0b1877,0 8px 20px #070e244d;border:1px solid #ffc979;position:absolute;bottom:calc(100% + 14px);padding:7px 12px;border-radius:5px;opacity:0;visibility:hidden;translate:0 6px;pointer-events:none}
+.deskLink span:after{content:"";width:9px;height:9px;position:absolute;bottom:-6px;left:50%;background:#0b142b;translate:-50% 0;rotate:45deg;border-bottom:1px solid #ffc979;border-right:1px solid #ffc979}
+.deskLink.writing span{bottom:auto;top:calc(100% + 11px);translate:0 -5px}
+.deskLink.writing span:after{top:-6px;bottom:auto;rotate:225deg}
+.deskLink:focus-visible span,.deskLink:focus-visible span:after{background:var(--accent);color:#0b142b}
+#deskObjects.exploring .deskLink span,.deskLink:is(:hover,:focus-visible) span{opacity:1;translate:0 0;visibility:visible;pointer-events:auto}
+.deskLink:is(:hover,:focus-visible):before{opacity:1}
+.deskLink:hover span,.deskLink:hover span:after{background:#ffd18a;color:#091329}
+.deskLink:hover:after,.deskLink:focus-visible:after{content:"";position:absolute;inset:-19px 0 100%}
+.deskLink.writing:is(:hover,:focus-visible):after{inset:100% 0 -18px}
+.studioTools{display:flex;gap:9px;align-items:center;position:absolute;bottom:31px;right:max(6%,(100% - 1220px)/2);z-index:4}
+.studioTools button{background:#07132cbd;border:1px solid #ede0cb57;height:38px;border-radius:20px;display:inline-flex;gap:9px;align-items:center;justify-content:center;backdrop-filter:blur(10px);color:#fff7e6;font:400 .875rem/1 var(--ui);text-shadow:0 2px 4px #091126}
+.studioTools button:is(:hover,[aria-pressed=true]){background:#202540;text-decoration:none;border-color:var(--accent);color:var(--accent)}
+#discover{padding:0 16px 0 13px}
+.deskSpark{width:17px;height:17px;color:var(--accent)}
+#studioMotion{width:38px}
+#studioMotion .ic{width:16px;stroke-width:2.4px}
+.dusk .valley{position:relative;overflow:hidden;border-radius:var(--edge);isolation:isolate;align-self:stretch;min-height:340px}
+.dusk .valley .river{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center}
+.dusk .leaves{display:none;pointer-events:none}
+.dusk .spine{transform-origin:12% center;box-shadow:-3px 1px 0 #531407,-5px 2px 0 #371616,0 18px 44px #0005}
+.dusk .workCard{position:relative;isolation:isolate}
+.dusk #article .prose p{max-width:63ch}
+.studioMoves .studioBar{transition:background-color .35s,border-color .35s}
+.studioMoves .siteNav a:after{transition:transform .28s}
+.studioMoves :is(.deskLink span,.deskLink:before){transition:opacity .21s,translate .24s,visibility .21s}
+.studioMoves #discover .deskSpark{animation:lantern 4s ease-in-out infinite}
+.studioMoves .workCard:before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;pointer-events:none;border-radius:inherit;background:radial-gradient(circle 230px at var(--px,12%) var(--py,18%),#f7bd6620,transparent);transition:opacity .22s}
+.studioMoves .workCard:is(:hover,:focus-visible):before{opacity:1}
+.studioMoves .workCard{transition:transform .3s,border-color .3s,box-shadow .3s}
+.studioMoves .workCard:hover{transform:translateY(-5px);box-shadow:0 10px 35px #01081d80}
+.studioMoves .brand:hover .pix{animation:pixelHop .55s ease-out}
+.studioMoves .valley .river,.studioMoves .featureArt .wide{translate:0 calc(var(--drift,0)*4.8%);scale:1.102}
+.studioMoves .valley .leaves{position:absolute;inset:0;display:block}
+.leaves i{width:5px;height:4px;background:#ffe58b;display:block;top:0;position:absolute;box-shadow:0 0 5px #ffbe3f;animation:drifting 8s linear infinite}
+.leaves i:nth-child(2n){background:#ffad45}
+.studioMoves .shelf .spine{transform:perspective(800px) rotateY(calc(var(--drift,0)*-17deg - 6deg)) rotateZ(calc(var(--drift,0)*3deg - 1deg));transition:scale .46s}
+.studioMoves .spine:hover{scale:1.04}
+.studioMoves .shorts a{transition:padding-left .3s}
+.studioMoves .shorts a:hover{padding-left:7px}
+.studioMoves .print .printName{transition:translate .36s,color .32s}
+.studioMoves .print:hover .printName{translate:0 -4px}
+.studioMoves .print:hover img{transform:scale(1.055)}
+.studioMoves dialog[open]{animation:readerIn .33s cubic-bezier(.16,.8,.3,1)}
+.studioMoves dialog[open]::backdrop{animation:nightIn .27s ease-out}
+.studioMoves .photoStage img{animation:changePrint .32s ease-out}
+.dusk:not(.studioMoves) :is(a,button,img,button *,a *){transition:none}
+.dusk:not(.studioMoves) :is(.workCard,.primary):hover,.dusk:not(.studioMoves) button:hover img{transform:none}
+.dusk:has(dialog[open]) #home *{animation-play-state:paused}
+@keyframes readerIn{from{opacity:0;transform:translateY(17px) scale(.976)}}
+@keyframes nightIn{from{opacity:0}}
+@keyframes changePrint{from{opacity:.35;scale:.987}}
+@keyframes glimmer{0%,100%{opacity:.17}55%{opacity:.86}}
+@keyframes lantern{0%,28%,100%{opacity:1}13%{opacity:.48;scale:.83}22%{scale:1.13}}
+@keyframes pixelHop{36%{transform:translateY(-5px) rotate(-7deg)}74%{transform:rotate(4deg)}}
+@keyframes drifting{
+ 0%{transform:translateY(0);opacity:0}
+ 13%{opacity:.85}
+ 25%{transform:translate(-16px,65px) rotate(-130deg)}
+ 53%{transform:translate(-56px,130px) rotate(34deg)}
+ 72%{transform:translate(-79px,174px) rotate(140deg);opacity:.65}
+ 100%{transform:translate(-130px,236px) rotate(265deg);opacity:0}
+}
+@container (max-width:1040px){
+ .dusk .scene{--axis-x:66%;--axis-y:50%}
+ .dusk .studioTools{right:5%;bottom:23px}
+}
+@container (max-width:900px){
+ .highSky{display:block;position:absolute;inset:0;pointer-events:none;mask-image:linear-gradient(170deg,transparent,#000 13%,transparent 56%);opacity:.73}
+ .studioMoves .highSky use:nth-child(3n){animation:glimmer 4.8s steps(16) infinite}
+ .dusk #home{--bar:74px}
+ .dusk .scene{--axis-x:74.5%;--axis-y:100%}
+ .dusk .siteNav a:after{display:none}
+ .dusk .siteNav{max-height:calc(100dvh - var(--bar) - 8px);overflow-y:auto;overscroll-behavior:contain}
+ .dusk .valley{min-height:0;aspect-ratio:2.3;width:100%}
+ .dusk .valley .river{min-height:0}
+}
+@container (min-width:720.01px) and (max-width:900px){
+ .dusk .introCopy{max-width:50%}
+ .dusk .scene .skyWindow{inset:auto 0 0;height:58cqw;mask-image:linear-gradient(transparent,#000 16%)}
+}
+@container (max-width:720px){
+ .highSky{mask-image:linear-gradient(210deg,#000 10%,transparent 60%);opacity:.56}
+ .dusk #home{--bar:68px}
+ .dusk .scene{--axis-x:100%;--axis-y:100%}
+ .dusk .scene .skyWindow{inset:auto 0 0;width:100%;height:70cqw;mask-image:linear-gradient(transparent,#000 25%)}
+ .dusk .studioTools{right:6%;bottom:16px}
+ .studioTools button{height:36px;font-size:.875rem;gap:7px}
+ #studioMotion{width:36px}
+ .deskLink span{padding:6px 9px;font-size:.8125rem}
+ .deskLink.writing span{top:calc(100% + 7px)}
+ .deskLink.games span{bottom:calc(100% + 8px)}
+ .deskLink.engineering span{bottom:calc(100% + 5px)}
+ .dusk .valley{aspect-ratio:1.76}
+ .studioMoves .shorts a:hover{padding-left:0}
+}
+@container (max-width:580px){
+ .dusk .studioTools{bottom:9px;right:4.8%}
+ .dusk .scene:has(.exploring) #discover{padding-inline:10px}
+ .dusk .scene:has(.exploring) #discover .deskSpark{display:none}
+ .dusk .deskLink.games{min-width:42px;min-height:38px;translate:-50% -57%}
+ .dusk .deskLink.writing{min-height:36px;translate:-50% -40%}
+ .dusk .deskLink.writing span{top:calc(100% + 4px)}
+}
+@container (max-width:365px){
+ .dusk .scene:has(.exploring) #discover{font-size:.8125rem;padding-inline:8px}
+}

@@ -12,15 +12,18 @@ plugins:
 
 # Setup
 title:            Ganesh Palanikumar
-tagline:          'Software Builder'
-description:      ''
-url:              https://ganesh-palanikumar.github.io
+tagline:          'Software Engineer'
+description:      'Ganesh Palanikumar, a software engineer in San Jose building AI agents, backend systems and tools for the Mac.'
+url:              https://ganeshpkumar.dev
+# Keep Atom identifiers stable when the site moves to a new domain.
+feed_id:          https://ganesh-palanikumar.github.io
 baseurl:          ""
+aalam_url:        https://arcloom.cc/games/aalam/
 
 author:
   name:           'Ganesh Palanikumar'
   email:          'ganeshpkumar93@gmail.com'
-  # url:            https://twitter.com/ganeshpalanikumar
+  github:         https://github.com/ganesh-palanikumar
 
 paginate:         5
 

@@ -1,0 +1,16 @@
+{% for row in rows %}
+  <div class="printRow{% if row.size == 1 %} panorama{% endif %}">
+    {% for id in row %}
+      {% assign picture = gallery.photos[id] %}
+      <a class="print" data-panel="photo-{{ id }}" aria-label="View {{ picture.title | escape }}"
+         href="{{ site.baseurl }}/public/images/photos/{{ id }}.{{ picture.extension }}"
+         style="--ratio:calc({{ picture.width }} / {{ picture.height }})">
+        <span class="framePhoto">
+          <img loading="lazy" decoding="async" src="{{ site.baseurl }}/public/images/photos/{{ id }}-sm.webp"
+               width="{{ picture.width }}" height="{{ picture.height }}" alt="{{ picture.alt | escape }}">
+        </span>
+        <span class="printName">{{ picture.title | escape }}</span>
+      </a>
+    {% endfor %}
+  </div>
+{% endfor %}

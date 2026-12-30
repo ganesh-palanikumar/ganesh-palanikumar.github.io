@@ -1,10 +1,27 @@
 ---
-layout: personal-revamp
+layout: default
 title: AI engineering
+description: A planned series on giving AI agents the right permissions, recovering from tool failures and testing end to end.
 ---
-<section class="intro"><h1>AI engineering</h1><p>A planned series on the engineering decisions behind production agents.</p><p><a href="{{ '/writing/' | relative_url }}">All writing</a></p></section>
-<section class="row"><h2>Planned topics</h2><div class="stack">
-<article><h3>How much should an agent decide?</h3><p>Drawing the boundary between model judgment and application logic.</p></article>
-<article><h3>What happens when a tool call fails?</h3><p>Retries, idempotency, and human review for agents that take action.</p></article>
-<article><h3>How do you evaluate an agent end to end?</h3><p>Measuring quality across model decisions, tool calls, and outcomes.</p></article>
-</div></section>
+<div class="intro">
+  <a class="back" href="{{ '/writing/' | relative_url }}">All writing</a>
+  <h1>AI engineering</h1>
+  <p>When an agent can spend a campaign budget, the difference between suggesting an action and taking it matters. I’m planning a series on the engineering decisions behind that distinction.</p>
+</div>
+<section class="row">
+  <h2>Planned topics</h2>
+  <div class="stack">
+    <article>
+      <h3>How much should an agent decide?</h3>
+      <p>Where to use model judgment, where to write a rule, and when to ask a person for approval.</p>
+    </article>
+    <article>
+      <h3>What happens when a tool call fails?</h3>
+      <p>A launch request times out. How do you find out whether it succeeded before retrying and risking a duplicate campaign?</p>
+    </article>
+    <article>
+      <h3>How do you evaluate an agent end to end?</h3>
+      <p>How to test the decisions, the tool calls, and the changes the agent actually made.</p>
+    </article>
+  </div>
+</section>

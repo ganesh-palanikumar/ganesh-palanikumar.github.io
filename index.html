@@ -1,31 +1,147 @@
 ---
-layout: personal-revamp
+layout: default
 title: Home
 ---
-<section class="intro">
-<h1>Hi, I’m Ganesh.</h1>
-<p>I’m a software engineer in San Jose. I build production AI agents and the backend systems that make them useful. At Omneky, I lead engineering decisions across the product and built its AI agent from the ground up.</p>
-</section>
-<section class="row" id="work">
-<h2>Selected work</h2>
-<div class="stack">
-<article><h3>Omneky AI agent</h3><p>Built the agent end to end, from the initial architecture through production.</p></article>
-<article><h3>Ad platform integrations</h3><p>Designed and maintained the importers and launchers that connect Omneky to external ad platforms.</p></article>
+{% include scene.html %}
+
+<div class="wrap interior">
+  <section class="block" id="engineering">
+    <div class="sectionHead" id="work">
+      <img class="pix" src="{{ site.baseurl }}/public/images/engineering.svg" alt="" width="32" height="30">
+      <h2>Engineering</h2>
+      <a class="readlink" data-panel="resume" href="{{ site.baseurl }}/career/">View résumé</a>
+    </div>
+    <div class="workGrid">
+      <a class="workCard" href="{{ site.baseurl }}/projects/#omneky" data-panel="agent">
+        <span class="cardTop">
+          <img class="pix" src="{{ site.baseurl }}/public/images/agent.svg" alt="" width="32" height="30">
+          <small>Production AI</small>
+        </span>
+        <strong>Omneky AI Agent</strong>
+        <span>I built the agent that takes an ad campaign from a brief to a launch, with a marketer’s approval.</span>
+        <b class="readlink">About the agent</b>
+      </a>
+      <a class="workCard" href="{{ site.baseurl }}/projects/omni/" data-panel="omni">
+        <span class="cardTop">
+          <img class="pix" src="{{ site.baseurl }}/public/images/omni.svg" alt="" width="32" height="30">
+          <small>macOS</small>
+        </span>
+        <strong>Omni for Mac</strong>
+        <span>Fifteen file tools in one shortcut. Convert photos, trim video and merge PDFs offline.</span>
+        <b class="readlink">Explore Omni</b>
+      </a>
+      <a class="workCard" href="{{ site.baseurl }}/projects/areq/" data-panel="areq">
+        <span class="cardTop">
+          <img class="pix" src="{{ site.baseurl }}/public/images/areq.svg" alt="" width="32" height="30">
+          <small>Python</small>
+        </span>
+        <strong>areq</strong>
+        <span>Async HTTP for Python, with the same calls and response objects you know from requests.</span>
+        <b class="readlink">See an example</b>
+      </a>
+    </div>
+  </section>
+
+  <section class="block" id="blog">
+    <div class="sectionHead">
+      <img class="pix" src="{{ site.baseurl }}/public/images/blog.svg" alt="" width="32" height="30">
+      <h2>Engineering blog</h2>
+      <a class="readlink" href="{{ site.baseurl }}/blog/">All posts</a>
+    </div>
+    {% assign posts = site.posts | where_exp: "post", "post.publish != false" %}
+    {% for post in posts limit:1 %}
+      <div class="essay">
+        <a class="featureArt" href="{{ post.url | relative_url }}" data-panel="article" aria-label="Open {{ post.title | escape }}">
+          <img src="{{ site.baseurl }}/public/images/journal.webp" loading="lazy" width="1200" height="800" alt="" class="wide">
+        </a>
+        <div>
+          <small>{{ post.topic | default: 'Engineering' }} · {{ post.date | date: '%B %-d, %Y' }}</small>
+          <h3><a data-panel="article" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p>{{ post.summary | default: post.excerpt | strip_html | strip | truncate: 180 | escape }}</p>
+          <a class="readlink" data-panel="article" href="{{ post.url | relative_url }}">Read the essay</a>
+        </div>
+      </div>
+    {% endfor %}
+    <div class="upcoming">
+      <small>Planned series</small>
+      <a class="readlink" data-panel="series" href="{{ site.baseurl }}/writing/ai-engineering/">Engineering AI agents for production</a>
+    </div>
+  </section>
+
+  <section class="block" id="games">
+    <div class="sectionHead">
+      <img class="pix" src="{{ site.baseurl }}/public/images/games.svg" alt="" width="32" height="30">
+      <h2>Games</h2>
+    </div>
+    <div class="gameLayout">
+      <img src="{{ site.baseurl }}/public/images/river.webp" width="1520" height="661" loading="lazy" class="river"
+           alt="A river winds past thatched houses and a banyan tree. Aalam concept art.">
+      <div>
+        <small>Browser game · In development</small>
+        <h3>Aalam</h3>
+        <p>The gods ask you to prepare a kingdom for Kalki’s birth. A little girl named Kayal wants to plant a banyan with you today.</p>
+        <p>I’m building a settlement game rooted in Tamil mythology, where you can walk through the village you helped grow.</p>
+        <div class="actions">
+          <a class="primary" href="{{ site.aalam_url }}" target="_blank" rel="noopener">Play Aalam</a>
+          <a class="readlink" data-panel="aalam" href="{{ site.baseurl }}/games/aalam/">Game diary</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="writing">
+    <div class="sectionHead">
+      <img class="pix" src="{{ site.baseurl }}/public/images/writing.svg" alt="" width="32" height="30">
+      <h2>Creative writing</h2>
+    </div>
+    <div class="shelf">
+      <a class="spine" data-panel="saga" href="{{ site.baseurl }}/writing/the-skandha-saga/">
+        <img src="{{ site.baseurl }}/public/images/vel.webp" width="700" height="1050" loading="lazy"
+             alt="The Skandha Saga. A bronze spear in the hills of Tamilagam.">
+      </a>
+      <div>
+        <small>Mythic fantasy · Novel in progress</small>
+        <h3><a data-panel="saga" href="{{ site.baseurl }}/writing/the-skandha-saga/">The Skandha Saga</a></h3>
+        <blockquote>“Before there was a general, there was a hunter.”</blockquote>
+        <p>In the hills of Tamilagam, an ancient spearhead lies buried. The creatures its owner once hunted are looking for it.</p>
+        <a class="readlink" data-panel="saga" href="{{ site.baseurl }}/writing/the-skandha-saga/">Read the opening</a>
+      </div>
+      <div class="shorts">
+        <a data-panel="story" href="{{ site.baseurl }}/writing/a-footnote-in-galactic-history/">
+          <small>Short story · Science fiction</small>
+          <strong>A Footnote in Galactic History</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {% include gallery.html %}
+
+  <section class="block" id="about">
+    <div class="sectionHead">
+      <img class="pix" src="{{ site.baseurl }}/public/images/about.svg" alt="" width="32" height="30">
+      <h2>About me</h2>
+    </div>
+    <div class="aboutGrid">
+      <div>
+        <h3>{{ site.title }}</h3>
+        <p>I live in San Jose, California. I studied computer science at IIT Madras and computational data science at Carnegie Mellon. Our <a href="https://arxiv.org/abs/1804.10331">paper on load balancing</a> won Best Paper at SIGMETRICS 2020.</p>
+        <p>Outside work I write fiction, play chess, and turn some of those games into stories. In one of them, a knight spends an entire battle standing still.</p>
+        <div class="accounts">
+          <a href="mailto:{{ site.author.email }}">Email</a>
+          <a href="{{ site.author.github }}">GitHub</a>
+          <a href="https://www.linkedin.com/in/ganesh-palanikumar">LinkedIn</a>
+        </div>
+      </div>
+      <div id="experience">
+        <h3>Experience</h3>
+        <dl>
+          <dt>Omneky</dt><dd>2023 – Present</dd>
+          <dt id="apple">Apple</dt><dd>2019 – 2022</dd>
+          <dt>Samsung</dt><dd>2015 – 2017</dd>
+        </dl>
+        <a id="resume" class="readlink" data-panel="resume" href="{{ site.baseurl }}/career/">Full résumé</a>
+      </div>
+    </div>
+  </section>
 </div>
-</section>
-<section class="row" id="experience">
-<h2>Experience</h2>
-<div class="stack">
-<p><strong>Omneky.</strong> Backend engineering and technical leadership.</p>
-<p><strong>Apple.</strong> Software engineering in ML privacy.</p>
-<p><strong>Education.</strong> MS from Carnegie Mellon University and BTech in Computer Science from IIT Madras. SIGMETRICS 2020 Best Paper.</p>
-</div>
-</section>
-<section class="row" id="writing">
-<h2>Writing</h2>
-<div><p>I’m planning a series on building and operating AI agents in production.</p><p><a href="{{ '/writing/' | relative_url }}">Explore writing</a></p></div>
-</section>
-<section class="row" id="resume">
-<h2>Résumé</h2>
-<div>{% if site.resume_url %}<a href="{{ site.revamp_resume_url | relative_url }}" download>Download résumé (PDF)</a>{% else %}<p><a href="mailto:ganeshpkumar93@gmail.com?subject=Résumé%20request">Request my résumé by email</a></p>{% endif %}</div>
-</section>

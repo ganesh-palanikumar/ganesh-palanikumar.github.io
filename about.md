@@ -1,11 +1,13 @@
 ---
 layout: page
 title: About
+description: About Ganesh Palanikumar, a software engineer based in San Jose, California.
 ---
- 
- Welcome to my homepage. 
 
+I’m Ganesh Palanikumar, a software engineer in San Jose. At Omneky, I built our AI agent and the systems that connect it to ad platforms.
 
- This is a place for me to keep track of my thoughts, projects, stories as well as provide a place for people to look at my career trajectory and resume.
+Before that, I worked on private machine learning at Apple and on Samsung Pay in Bengaluru. I studied computer science at IIT Madras and computational data science at Carnegie Mellon.
 
- My website is still a work in progress, so please bear with me as I flesh this out.
+I also build [tools for the Mac and Python developers]({{ '/projects/' | relative_url }}) and [write about engineering]({{ '/writing/' | relative_url }}).
+
+[Get in touch](mailto:{{ site.author.email }})
