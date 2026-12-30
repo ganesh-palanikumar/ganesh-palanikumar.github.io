@@ -30,6 +30,9 @@ document.addEventListener('keydown', event => {
 document.addEventListener('focusin', event => {
   if (nav.classList.contains('visible') && !bar.contains(event.target)) setMenu(false);
 });
+window.addEventListener('blur', () => {
+  if (nav.classList.contains('visible')) setMenu(false);
+});
 
 let active;
 let scheduled = false;
