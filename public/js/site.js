@@ -25,8 +25,10 @@ document.addEventListener('keydown', event => {
     menu.focus();
   }
 });
-bar.addEventListener('focusout', event => {
-  if (!bar.contains(event.relatedTarget) && nav.classList.contains('visible')) setMenu(false);
+// Safari can blur the menu button without focusing a pressed link. Let the
+// click finish unless focus has actually moved outside the navigation bar.
+document.addEventListener('focusin', event => {
+  if (nav.classList.contains('visible') && !bar.contains(event.target)) setMenu(false);
 });
 
 let active;
